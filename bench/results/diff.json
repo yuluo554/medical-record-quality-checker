@@ -1,0 +1,2086 @@
+{
+  "total": 344,
+  "passed": 344,
+  "failed": 0,
+  "seconds": 57.18,
+  "sections": {
+    "cli_contract": 22,
+    "parse": 114,
+    "check": 112,
+    "known_legacy_bug_fixed": 4,
+    "run": 60,
+    "edge_parse": 5,
+    "edge_check": 5,
+    "edge_run": 5,
+    "benchmark": 9,
+    "datagen": 3,
+    "report": 5
+  },
+  "failures": [],
+  "results": [
+    {
+      "section": "cli_contract",
+      "name": "version",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "cli_contract",
+      "name": "help_root",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "cli_contract",
+      "name": "help_demo",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "cli_contract",
+      "name": "help_parse",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "cli_contract",
+      "name": "help_check",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "cli_contract",
+      "name": "help_run",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "cli_contract",
+      "name": "help_benchmark",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "cli_contract",
+      "name": "no_args",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "cli_contract",
+      "name": "unknown_command",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "cli_contract",
+      "name": "parse_missing_required",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "cli_contract",
+      "name": "parse_missing_value",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "cli_contract",
+      "name": "parse_unrecognized_extra",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "cli_contract",
+      "name": "parse_unknown_opt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "cli_contract",
+      "name": "check_unknown_opt_missing_req",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "cli_contract",
+      "name": "run_report_missing_value",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "cli_contract",
+      "name": "bench_unknown_opt_value_missing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "cli_contract",
+      "name": "bench_no_name",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "cli_contract",
+      "name": "bench_invalid_choice",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "cli_contract",
+      "name": "bench_invalid_float",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "cli_contract",
+      "name": "bench_missing_second_value",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "cli_contract",
+      "name": "parse_input_equals",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "cli_contract",
+      "name": "demo",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/appendicitis_001",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/appendicitis_002",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/appendicitis_003",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/appendicitis_004",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/appendicitis_005",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/appendicitis_006",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/appendicitis_007",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/appendicitis_008",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/appendicitis_009",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/appendicitis_010",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/appendicitis_011",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/appendicitis_012",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/appendicitis_013",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/appendicitis_014",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/appendicitis_015",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/appendicitis_016",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/appendicitis_017",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/appendicitis_018",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/appendicitis_019",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/appendicitis_020",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/cap_001",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/cap_002",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/cap_003",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/cap_004",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/cap_005",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/cap_006",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/cap_007",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/cap_008",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/cap_009",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/cap_010",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/cap_011",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/cap_012",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/cap_013",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/cap_014",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/cap_015",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/cap_016",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/cap_017",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/cap_018",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/cap_019",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/cap_020",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/gallstone_001",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/gallstone_002",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/gallstone_003",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/gallstone_004",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/gallstone_005",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/gallstone_006",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/gallstone_007",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/gallstone_008",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/gallstone_009",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/gallstone_010",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/gallstone_011",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/gallstone_012",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/gallstone_013",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/gallstone_014",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/gallstone_015",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/gallstone_016",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/gallstone_017",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/gallstone_018",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/gallstone_019",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/samples/gallstone_020",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/ctrl_appendicitis_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/ctrl_appendicitis_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/ctrl_appendicitis_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/ctrl_appendicitis_04",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/ctrl_cap_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/ctrl_cap_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/ctrl_cap_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/ctrl_cap_04",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/ctrl_gallstone_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/ctrl_gallstone_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/ctrl_gallstone_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/ctrl_gallstone_04",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-ANTI-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-ANTI-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-ANTI-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-BLOOD-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-BLOOD-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-BLOOD-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-DIAG-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-DIAG-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-DIAG-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-LAB-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-LAB-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-LAB-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-LAB-02_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-LAB-02_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-LAB-02_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-ORD-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-ORD-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-ORD-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-SURG-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-SURG-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-SURG-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-SURG-02_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-SURG-02_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-SURG-02_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-TIME-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-TIME-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_C-TIME-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_F-REQ-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_F-REQ-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_F-REQ-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_F-SIGN-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_F-SIGN-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_F-SIGN-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_F-TIME-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_F-TIME-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_F-TIME-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_F-TIME-02_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_F-TIME-02_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_F-TIME-02_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_F-TIME-03_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_F-TIME-03_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "parse",
+      "name": "data/paired/defect_F-TIME-03_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/appendicitis_001",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/appendicitis_002",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/appendicitis_003",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/appendicitis_004",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/appendicitis_005",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/appendicitis_006",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/appendicitis_007",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/appendicitis_008",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/appendicitis_009",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/appendicitis_010",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/appendicitis_011",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/appendicitis_012",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/appendicitis_013",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/appendicitis_014",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/appendicitis_015",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/appendicitis_016",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/appendicitis_017",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/appendicitis_018",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/appendicitis_019",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/appendicitis_020",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/cap_001",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/cap_002",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/cap_003",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/cap_004",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/cap_005",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/cap_006",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "known_legacy_bug_fixed",
+      "name": "data/samples/cap_007",
+      "ok": true,
+      "detail": "legacy v0.2.0: check crashes (ValueError: min() iterable argument is empty, R-TL-08 ctx sign bug); Rust: rc=0 + R-TL-08 fail finding"
+    },
+    {
+      "section": "check",
+      "name": "data/samples/cap_008",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "known_legacy_bug_fixed",
+      "name": "data/samples/cap_009",
+      "ok": true,
+      "detail": "legacy v0.2.0: check crashes (ValueError: min() iterable argument is empty, R-TL-08 ctx sign bug); Rust: rc=0 + R-TL-08 fail finding"
+    },
+    {
+      "section": "check",
+      "name": "data/samples/cap_010",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/cap_011",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/cap_012",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/cap_013",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/cap_014",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/cap_015",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/cap_016",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/cap_017",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/cap_018",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/cap_019",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/cap_020",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/gallstone_001",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/gallstone_002",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/gallstone_003",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/gallstone_004",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/gallstone_005",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/gallstone_006",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/gallstone_007",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/gallstone_008",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/gallstone_009",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/gallstone_010",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/gallstone_011",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/gallstone_012",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/gallstone_013",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/gallstone_014",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/gallstone_015",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/gallstone_016",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/gallstone_017",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/gallstone_018",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/gallstone_019",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/samples/gallstone_020",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/ctrl_appendicitis_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/ctrl_appendicitis_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/ctrl_appendicitis_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/ctrl_appendicitis_04",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/ctrl_cap_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/ctrl_cap_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/ctrl_cap_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/ctrl_cap_04",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/ctrl_gallstone_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/ctrl_gallstone_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/ctrl_gallstone_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/ctrl_gallstone_04",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-ANTI-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-ANTI-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-ANTI-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-BLOOD-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-BLOOD-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-BLOOD-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-DIAG-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-DIAG-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-DIAG-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-LAB-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-LAB-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-LAB-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-LAB-02_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-LAB-02_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-LAB-02_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-ORD-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-ORD-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-ORD-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-SURG-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-SURG-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-SURG-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-SURG-02_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-SURG-02_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-SURG-02_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-TIME-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-TIME-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_C-TIME-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_F-REQ-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_F-REQ-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_F-REQ-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_F-SIGN-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_F-SIGN-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_F-SIGN-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_F-TIME-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_F-TIME-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_F-TIME-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_F-TIME-02_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_F-TIME-02_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_F-TIME-02_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_F-TIME-03_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_F-TIME-03_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "check",
+      "name": "data/paired/defect_F-TIME-03_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/ctrl_appendicitis_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/ctrl_appendicitis_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/ctrl_appendicitis_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/ctrl_appendicitis_04",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/ctrl_cap_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/ctrl_cap_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/ctrl_cap_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/ctrl_cap_04",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/ctrl_gallstone_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/ctrl_gallstone_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/ctrl_gallstone_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/ctrl_gallstone_04",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-ANTI-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-ANTI-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-ANTI-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-BLOOD-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-BLOOD-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-BLOOD-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-DIAG-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-DIAG-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-DIAG-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-LAB-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-LAB-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-LAB-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-LAB-02_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-LAB-02_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-LAB-02_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-ORD-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-ORD-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-ORD-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-SURG-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-SURG-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-SURG-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-SURG-02_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-SURG-02_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-SURG-02_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-TIME-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-TIME-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_C-TIME-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_F-REQ-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_F-REQ-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_F-REQ-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_F-SIGN-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_F-SIGN-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_F-SIGN-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_F-TIME-01_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_F-TIME-01_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_F-TIME-01_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_F-TIME-02_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_F-TIME-02_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_F-TIME-02_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_F-TIME-03_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_F-TIME-03_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/paired/defect_F-TIME-03_03",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/samples/appendicitis_001",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/samples/appendicitis_002",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/samples/cap_001",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/samples/cap_002",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/samples/gallstone_001",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "run",
+      "name": "data/samples/gallstone_003",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "known_legacy_bug_fixed",
+      "name": "run data/samples/cap_007",
+      "ok": true,
+      "detail": "legacy v0.2.0: run fails (rc=1, ValueError: min() iterable argument is empty); Rust: rc=0, overall=fail with R-TL-08 finding"
+    },
+    {
+      "section": "known_legacy_bug_fixed",
+      "name": "run data/samples/cap_009",
+      "ok": true,
+      "detail": "legacy v0.2.0: run fails (rc=1, ValueError: min() iterable argument is empty); Rust: rc=0, overall=fail with R-TL-08 finding"
+    },
+    {
+      "section": "edge_parse",
+      "name": "empty",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "edge_check",
+      "name": "empty",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "edge_run",
+      "name": "empty",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "edge_parse",
+      "name": "unknown_txt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "edge_check",
+      "name": "unknown_txt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "edge_run",
+      "name": "unknown_txt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "edge_parse",
+      "name": "duplicate_part",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "edge_check",
+      "name": "duplicate_part",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "edge_run",
+      "name": "duplicate_part",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "edge_parse",
+      "name": "missing_complaint",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "edge_check",
+      "name": "missing_complaint",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "edge_run",
+      "name": "missing_complaint",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "edge_parse",
+      "name": "nonexistent_dir",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "edge_check",
+      "name": "nonexistent_dir",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "edge_run",
+      "name": "nonexistent_dir",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "benchmark",
+      "name": "parse_default",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "benchmark",
+      "name": "parse_paired",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "benchmark",
+      "name": "parse_gate_fail",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "benchmark",
+      "name": "parse_missing_dir",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "benchmark",
+      "name": "detect_default",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "benchmark",
+      "name": "detect_gate_fail",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "benchmark",
+      "name": "detect_missing_dir",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "benchmark",
+      "name": "detect_on_samples",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "benchmark",
+      "name": "parse_double_dash_equals",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "datagen",
+      "name": "clean_small",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "datagen",
+      "name": "paired_small",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "datagen",
+      "name": "verify_repo_datasets",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "report",
+      "name": "data/samples/cap_001",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "report",
+      "name": "data/samples/appendicitis_001",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "report",
+      "name": "data/paired/defect_C-LAB-02_01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "report",
+      "name": "data/paired/ctrl_gallstone_02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "report",
+      "name": "deterministic_bytes",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

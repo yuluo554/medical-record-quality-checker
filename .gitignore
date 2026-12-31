@@ -1,4 +1,8 @@
-# Python
+# Rust
+target/
+**/*.rs.bk
+
+# Python（仅 harness / 校验脚本；legacy Python 实现见 legacy 分支）
 __pycache__/
 *.py[cod]
 *.egg-info/
@@ -15,7 +19,8 @@ venv/
 output/
 reports/
 *.log
-# 二次迭代交接物（含本机绝对路径，不入公共仓）
+_diff_*.docx
+_det_*.docx
 update/
 
 # 打包产物

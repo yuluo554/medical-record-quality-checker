@@ -1,0 +1,324 @@
+{
+  "cold": {
+    "demo": {
+      "legacy": {
+        "n": 21,
+        "median_ms": 221.767,
+        "min_ms": 207.246,
+        "p90_ms": 228.273,
+        "round_medians_ms": [
+          219.431,
+          227.691,
+          221.767
+        ]
+      },
+      "rust": {
+        "n": 21,
+        "median_ms": 21.91,
+        "min_ms": 19.288,
+        "p90_ms": 30.916,
+        "round_medians_ms": [
+          21.737,
+          21.91,
+          22.261
+        ]
+      },
+      "speedup": 10.12
+    },
+    "benchmark_parse": {
+      "legacy": {
+        "n": 21,
+        "median_ms": 291.628,
+        "min_ms": 280.705,
+        "p90_ms": 304.664,
+        "round_medians_ms": [
+          291.628,
+          291.081,
+          300.579
+        ]
+      },
+      "rust": {
+        "n": 21,
+        "median_ms": 101.066,
+        "min_ms": 97.376,
+        "p90_ms": 104.079,
+        "round_medians_ms": [
+          101.556,
+          100.091,
+          101.066
+        ]
+      },
+      "speedup": 2.89
+    },
+    "benchmark_detect": {
+      "legacy": {
+        "n": 21,
+        "median_ms": 191.817,
+        "min_ms": 180.272,
+        "p90_ms": 211.487,
+        "round_medians_ms": [
+          191.817,
+          200.16,
+          188.969
+        ]
+      },
+      "rust": {
+        "n": 21,
+        "median_ms": 68.867,
+        "min_ms": 63.821,
+        "p90_ms": 79.217,
+        "round_medians_ms": [
+          71.687,
+          68.05,
+          68.867
+        ]
+      },
+      "speedup": 2.79
+    }
+  },
+  "inproc": {
+    "benchmark_parse_ms": {
+      "legacy": {
+        "n": 15,
+        "median_ms": 188.501,
+        "min_ms": 167.749,
+        "p90_ms": 193.879,
+        "round_medians_ms": [
+          173.432,
+          188.501,
+          220.927
+        ]
+      },
+      "rust": {
+        "n": 15,
+        "median_ms": 69.101,
+        "min_ms": 63.735,
+        "p90_ms": 83.575,
+        "round_medians_ms": [
+          69.101,
+          81.229,
+          67.359
+        ]
+      },
+      "speedup": 2.73
+    },
+    "run_one_sample_ms": {
+      "legacy": {
+        "n": 30,
+        "median_ms": 4.072,
+        "min_ms": 3.752,
+        "p90_ms": 5.57,
+        "round_medians_ms": [
+          3.939,
+          5.358,
+          4.072
+        ]
+      },
+      "rust": {
+        "n": 30,
+        "median_ms": 0.985,
+        "min_ms": 0.842,
+        "p90_ms": 1.554,
+        "round_medians_ms": [
+          0.905,
+          1.805,
+          0.985
+        ]
+      },
+      "speedup": 4.13
+    },
+    "benchmark_parse_cli_ms": {
+      "legacy": {
+        "n": 15,
+        "median_ms": 186.988,
+        "min_ms": 173.33,
+        "p90_ms": 208.979,
+        "round_medians_ms": [
+          176.615,
+          189.425,
+          186.988
+        ]
+      },
+      "rust": {
+        "n": 15,
+        "median_ms": 74.455,
+        "min_ms": 64.243,
+        "p90_ms": 81.245,
+        "round_medians_ms": [
+          74.455,
+          96.63,
+          71.777
+        ]
+      },
+      "speedup": 2.51
+    },
+    "benchmark_detect_cli_ms": {
+      "legacy": {
+        "n": 15,
+        "median_ms": 83.858,
+        "min_ms": 78.815,
+        "p90_ms": 93.908,
+        "round_medians_ms": [
+          83.858,
+          143.408,
+          83.394
+        ]
+      },
+      "rust": {
+        "n": 15,
+        "median_ms": 52.174,
+        "min_ms": 42.289,
+        "p90_ms": 55.814,
+        "round_medians_ms": [
+          52.174,
+          55.211,
+          45.362
+        ]
+      },
+      "speedup": 1.61
+    },
+    "detect_eval_ms": {
+      "legacy": {
+        "n": 15,
+        "median_ms": 91.959,
+        "min_ms": 72.969,
+        "p90_ms": 103.916,
+        "round_medians_ms": [
+          84.076,
+          135.407,
+          91.959
+        ]
+      },
+      "rust": {
+        "n": 15,
+        "median_ms": 54.295,
+        "min_ms": 42.677,
+        "p90_ms": 60.393,
+        "round_medians_ms": [
+          54.295,
+          60.632,
+          45.823
+        ]
+      },
+      "speedup": 1.69
+    }
+  },
+  "pure": {
+    "rule_engine_ms": {
+      "legacy": {
+        "n": 300,
+        "median_ms": 0.128,
+        "min_ms": 0.112,
+        "p90_ms": 0.25,
+        "round_medians_ms": [
+          0.128,
+          0.131,
+          0.123
+        ]
+      },
+      "rust": {
+        "n": 300,
+        "median_ms": 0.032,
+        "min_ms": 0.03,
+        "p90_ms": 0.036,
+        "round_medians_ms": [
+          0.032,
+          0.033,
+          0.032
+        ]
+      },
+      "speedup": 4.0
+    },
+    "parse_one_ms": {
+      "legacy": {
+        "n": 150,
+        "median_ms": 1.089,
+        "min_ms": 0.771,
+        "p90_ms": 1.902,
+        "round_medians_ms": [
+          0.974,
+          1.187,
+          1.089
+        ]
+      },
+      "rust": {
+        "n": 150,
+        "median_ms": 0.475,
+        "min_ms": 0.379,
+        "p90_ms": 0.865,
+        "round_medians_ms": [
+          0.474,
+          0.545,
+          0.475
+        ]
+      },
+      "speedup": 2.29
+    },
+    "parse_texts_ms": {
+      "legacy": {
+        "n": 300,
+        "median_ms": 0.218,
+        "min_ms": 0.19,
+        "p90_ms": 0.273,
+        "round_medians_ms": [
+          0.218,
+          0.247,
+          0.217
+        ]
+      },
+      "rust": {
+        "n": 300,
+        "median_ms": 0.086,
+        "min_ms": 0.077,
+        "p90_ms": 0.09,
+        "round_medians_ms": [
+          0.079,
+          0.088,
+          0.086
+        ]
+      },
+      "speedup": 2.53
+    },
+    "parse_all_texts_ms": {
+      "legacy": {
+        "n": 15,
+        "median_ms": 18.083,
+        "min_ms": 14.295,
+        "p90_ms": 20.195,
+        "round_medians_ms": [
+          18.083,
+          21.308,
+          15.762
+        ]
+      },
+      "rust": {
+        "n": 15,
+        "median_ms": 5.221,
+        "min_ms": 4.442,
+        "p90_ms": 6.927,
+        "round_medians_ms": [
+          5.267,
+          5.056,
+          5.221
+        ]
+      },
+      "speedup": 3.46
+    }
+  },
+  "meta": {
+    "legacy": "C:\\Users\\ASUS\\.minimax\\bunny\\spaces\\GitHub-公开项目-Rust-重写-3006807f-044e-4042-ad93-8e1c1ffef181\\artifacts\\1ce43a91-公开仓库盘点与-100-目标定义\\repos\\medical-record-quality-checker",
+    "rust": "C:\\Users\\ASUS\\.minimax\\bunny\\spaces\\GitHub-公开项目-Rust-重写-3006807f-044e-4042-ad93-8e1c1ffef181\\artifacts\\rewrite\\medical-record-quality-checker\\target\\release\\mrqc.exe",
+    "inproc_exe": "C:\\Users\\ASUS\\.minimax\\bunny\\spaces\\GitHub-公开项目-Rust-重写-3006807f-044e-4042-ad93-8e1c1ffef181\\artifacts\\rewrite\\medical-record-quality-checker\\target\\release\\examples\\inproc_bench.exe",
+    "cold_n": 7,
+    "rounds": 3,
+    "parse_n": 5,
+    "run_n": 10,
+    "timestamp_utc": "2026-12-31T10:01:12Z",
+    "notes": [
+      "cold includes process spawn; Windows spawn floor ~10-19 ms (see plan baselines/spawn_floors.json), so cold speedup is capped ~8-15x",
+      "inproc compares legacy Python API/CLI-in-process vs Rust library/in-process CLI; pure is preloaded compute only",
+      "no claim of 100x: observed speedups are reported as measured, target band for 60-record parse is 15-40x"
+    ],
+    "spawn_floors": null
+  }
+}
