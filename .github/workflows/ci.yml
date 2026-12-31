@@ -5,7 +5,6 @@ on:
     branches: [main]
   pull_request:
 
-# 同一分支的新推送取消在跑的旧 run（不取消 main 的既有 run）
 concurrency:
   group: ci-${{ github.ref }}
   cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
@@ -14,36 +13,95 @@ permissions:
   contents: read
 
 jobs:
-  test:
-    # 双 OS 维度：knowledge_dir() 的包内定位是跨 OS 最敏感的代码
-    # （site-packages 布局 / 路径分隔符），此前只在 linux 跑过。
+  # 轨道一：Rust（fmt + clippy -D warnings + test 全 feature + 数据 sha256）
+  rust:
     runs-on: ${{ matrix.os }}
-    # Windows runner 默认控制台编码是 cp1252，CLI 中文输出会 UnicodeEncodeError；
-    # 强制 UTF-8 输出（与 README「控制台中文加 -X utf8」一致）。
-    env:
-      PYTHONIOENCODING: utf-8
     strategy:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, windows-latest]
-        python-version: ["3.12"]
     steps:
       - uses: actions/checkout@v7
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
       - uses: actions/setup-python@v7
         with:
-          python-version: ${{ matrix.python-version }}
+          python-version: "3.12"
+      - name: Cache cargo
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            target
+          key: ${{ runner.os }}-cargo-${{ hashFiles('**/Cargo.lock') }}
+      - name: Format check
+        run: cargo fmt --all -- --check
+      - name: Clippy (all targets, all features, deny warnings)
+        run: cargo clippy --all-targets --all-features -- -D warnings
+      - name: Tests (default features)
+        run: cargo test
+      - name: Tests (all features: report + web + llm)
+        run: cargo test --all-features
+      - name: Build release binary
+        run: cargo build --release --examples
+      - name: Data pack sha256 (830 data files + knowledge pack)
+        run: python tools/check_data_sha256.py
+
+  # 轨道二：legacy Python 套件（从 legacy 分支检出旧实现并跑原测试）
+  legacy-python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: legacy
+          path: legacy
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
       - name: Install package with all extras
-        # 显式装全量 extras：防止测试期依赖缺失导致整模块静默跳过（dev 绿但悄悄少跑）
+        working-directory: legacy
         run: |
           python -m pip install --upgrade pip
           pip install -e ".[dev,web,report]"
-          pip install build  # 打包门禁步骤需要
-      - name: Run tests
+          pip install build
+      - name: Run legacy tests
+        working-directory: legacy
         run: pytest
-      - name: CLI smoke
-        run: mrqc demo
-      - name: Packaging gate (non-editable wheel; knowledge base must load)
-        # P0 回归守门：装成 wheel（不带 -e）后在**仓外**目录跑 check，必须 33 条
-        # finding（改前 0 条且 rc=0——静默退化成永远说「通过」的空壳）。
-        # 全部路径交给脚本内的 Python 处理，规避 Windows/Git-Bash 的 MSYS 路径改写。
+      - name: Legacy packaging gate
+        working-directory: legacy
         run: python tools/ci_packaging_gate.py
+
+  # 轨道三：差分（legacy oracle vs Rust，逐字节）+ 基准复测
+  differential:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          ref: legacy
+          path: legacy
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Install diff harness Python deps
+        run: pip install pytest pyyaml python-docx
+      - name: Build Rust binary + benchmark driver
+        run: cargo build --release --examples
+      - name: Differential harness (stdout/stderr/exit bytes + datagen trees + docx)
+        run: |
+          python harness/diff_harness.py --legacy legacy --json bench/results/diff.json --md bench/results/diff.md
+          cat bench/results/diff.md
+      - name: Benchmark harness (cold / inproc / pure)
+        run: |
+          python harness/bench_harness.py --legacy legacy --json bench/results/bench.json --md bench/results/bench.md
+      - name: Data pack sha256
+        run: python tools/check_data_sha256.py
+      - name: No secrets / no large artifacts guard
+        run: |
+          set -e
+          if git ls-files | grep -E '(^\.env$|\.env\.|secret|private_key|\.pem$|\.key$)'; then echo 'secret-like file tracked'; exit 1; fi
+          if git ls-files | grep -E '(^|/)(target|\.venv|node_modules)/'; then echo 'build artifact tracked'; exit 1; fi
+          if git ls-files -z | xargs -0 du -k | awk '$1 > 1024 {print; bad=1} END {exit bad}'; then :; else echo 'file > 1 MiB tracked'; exit 1; fi

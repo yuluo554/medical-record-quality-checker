@@ -1,0 +1,26 @@
+[package]
+name = "mrqc-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "mrqc command line entry (single binary mrqc)."
+
+[[bin]]
+name = "mrqc"
+path = "src/main.rs"
+
+[lib]
+name = "mrqc_cli"
+path = "src/lib.rs"
+
+[features]
+default = ["report"]
+report = ["mrqc-core/report"]
+web = ["mrqc-core/web"]
+llm = ["mrqc-core/llm"]
+
+[dependencies]
+mrqc-core = { path = "../mrqc-core", default-features = false }
+organ-core = { path = "../../vendor/organ-core" }
+regex = "1"

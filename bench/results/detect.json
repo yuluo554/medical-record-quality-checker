@@ -1,0 +1,76 @@
+{
+  "n_records": 54,
+  "n_defect_records": 42,
+  "n_clean_records": 12,
+  "per_defect_detection": {
+    "C-ANTI-01": [
+      3,
+      3
+    ],
+    "C-BLOOD-01": [
+      3,
+      3
+    ],
+    "C-DIAG-01": [
+      3,
+      3
+    ],
+    "C-LAB-01": [
+      3,
+      3
+    ],
+    "C-LAB-02": [
+      3,
+      3
+    ],
+    "C-ORD-01": [
+      3,
+      3
+    ],
+    "C-SURG-01": [
+      3,
+      3
+    ],
+    "C-SURG-02": [
+      3,
+      3
+    ],
+    "C-TIME-01": [
+      3,
+      3
+    ],
+    "F-REQ-01": [
+      3,
+      3
+    ],
+    "F-SIGN-01": [
+      3,
+      3
+    ],
+    "F-TIME-01": [
+      3,
+      3
+    ],
+    "F-TIME-02": [
+      3,
+      3
+    ],
+    "F-TIME-03": [
+      3,
+      3
+    ]
+  },
+  "detection_rate": 1.0,
+  "detection_rate_note": "主缺陷检出（need_confirm 计入非 pass；C-LAB-02 的 also_expect=C-LAB-01 为可选命中）",
+  "clean_false_positives": 0,
+  "clean_fp_detail": [],
+  "missed_detail": [],
+  "unexpected_findings": 0,
+  "severity_distribution": {
+    "CRITICAL": 6,
+    "HIGH": 36,
+    "NEED_CONFIRM": 3
+  },
+  "basis_linkage_rate": 1.0,
+  "n_non_pass_findings": 45
+}

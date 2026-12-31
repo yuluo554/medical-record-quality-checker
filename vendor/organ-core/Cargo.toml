@@ -1,0 +1,9 @@
+[package]
+name = "organ-core"
+description = "Vendored copy of organ-core (shared deterministic organ framework, zero dependencies)."
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+rust-version = "1.75"
+
+[dependencies]
